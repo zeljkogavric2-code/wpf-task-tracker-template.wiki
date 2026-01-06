@@ -1,1 +1,3 @@
--
+Sadrži:
+
+* tekstualni tok rada
