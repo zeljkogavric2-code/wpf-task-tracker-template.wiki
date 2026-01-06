@@ -1,1 +1,5 @@
--
+Sadrži:
+
+* izuzetke
+* uzroke
+* rešenja
