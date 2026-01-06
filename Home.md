@@ -1,1 +1,5 @@
-Welcome to the wpf-task-tracker-template wiki!
+Sadrži:
+
+* opis aplikacije
+* svrhu
+* kratak opis funkcionalnosti
