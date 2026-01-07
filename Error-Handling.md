@@ -1,5 +1,6 @@
-Sadrži:
+Opišite kako aplikacija reaguje na greške.
 
-* izuzetke
-* uzroke
-* rešenja
+Navedite:
+- koje greške mogu nastati
+- gde se one obrađuju
+- kakav je uticaj grešaka na rad aplikacije
