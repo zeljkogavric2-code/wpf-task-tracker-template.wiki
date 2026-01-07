@@ -1,3 +1,6 @@
-Sadrži:
+Opišite tok rada aplikacije.
 
-* tekstualni tok rada
+Korak po korak opišite:
+- dodavanje zadatka
+- čuvanje podataka
+- učitavanje podataka pri pokretanju aplikacije
