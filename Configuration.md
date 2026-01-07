@@ -1,3 +1,1 @@
-Sadrži:
-
-* parametre iz App.config
+Izvucite i opišite parametre iz App.config
