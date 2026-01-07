@@ -1,5 +1,6 @@
-Sadrži:
+Opišite sistem logovanja u aplikaciji.
 
-* log poruke
-* značenje
-* akcije
+Navedite:
+- gde se logovi zapisuju
+- koje vrste poruka se loguju
+- u kojim delovima aplikacije se koristi logger
