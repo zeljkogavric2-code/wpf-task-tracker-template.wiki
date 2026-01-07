@@ -1,4 +1,5 @@
-Sadrži:
+Opišite modele koji se koriste u aplikaciji.
 
-* opis TaskItem
-* značenje polja
+Za svaki model navedite:
+- čemu služi
+- značenje njegovih svojstava
