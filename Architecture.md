@@ -1,3 +1,11 @@
+Domain model
+Services
+Business rules
+Data Persistance
+Loggging 
+
+
+
 Opišite strukturu aplikacije i njene slojeve.
 
 Objasnite ulogu:
