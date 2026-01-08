@@ -1,8 +1,8 @@
-Domain model
-Services
-Business rules
-Data Persistance
-Loggging 
+* Domain model
+* Services
+* Business rules
+* Data Persistance
+* Loggging 
 
 
 
