@@ -9,20 +9,20 @@ Objasnite ulogu:
 
 Aplikacija je organizovana po slojevima i prati MVVVM obrazac.
 Struktura projekta je:
--UI
+* UI
  Sadrzi XAML prikaz aplikacije (View)
  UI je zaduzen iskljucivo za prikaz, ne sadrzi nikakva poslovna pravila
 
--ViewModels
+* ViewModels
  Povezuje UI sa poslovnom logikom
  Sadrzi podatke i komande koje UI koristi
 
-- Services
+* Services
  Sadrzi poslovnu logiku aplikacije
  Ovde se nalaze validacije i pravila rada
 
-- Infrastructure 
+* Infrastructure 
  Sadrzi tehnicke delove sistema, kao sto su cuvanje podataka, logovanje i klasa za kreiranje komandi
 
--Models
+* Models
  Sadrzi domenske modele koji predstavljaju podatke aplikacije
